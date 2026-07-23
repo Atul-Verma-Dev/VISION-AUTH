@@ -194,4 +194,4 @@ Vision-Auth is a portfolio/learning project and is not intended as a primary sec
 
 ---
 
-*Part of a two-project portfolio alongside [Lumina](link-to-lumina) — an AI-powered code reviewer with parallel threading and SQLite history.*
+*Part of a two-project portfolio alongside [Lumina](https://github.com/Atul-Verma-Dev/AI-code-reviewer) — an AI-powered code reviewer with parallel threading and SQLite history.*
